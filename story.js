@@ -280,7 +280,8 @@ window.CHRISTABEL_STORY = {
       "next": "dream1",
       "choices": null,
       "portrait": null,
-      "chapter": null
+      "chapter": null,
+      "sceneEffect": "bracy"
     },
     "dream1": {
       "id": "dream1",
@@ -561,7 +562,8 @@ window.CHRISTABEL_STORY = {
       "next": "ending_good",
       "choices": null,
       "portrait": null,
-      "chapter": null
+      "chapter": null,
+      "sceneEffect": "porter"
     },
     "ending_good": {
       "id": "ending_good",
@@ -712,7 +714,7 @@ window.CHRISTABEL_STORY = {
       "text": "My sire is Lord Roland de Vaux\nOf Tryermaine—sir, dost thou know?",
       "next": "leoline_knock5",
       "choices": null,
-      "portrait": null,
+      "portrait": "Lord_Roland",
       "chapter": null
     },
     "choice_prayer": {
@@ -908,7 +910,7 @@ window.CHRISTABEL_STORY = {
       "location": "room",
       "speaker": "Geraldine",
       "text": "But now unrobe yourself; for I\nMust pray, ere yet in bed I lie.",
-      "next": "normal_room7",
+      "next": "choice_gown",
       "choices": null,
       "portrait": null,
       "chapter": null
